@@ -1,0 +1,22 @@
+[hidden]{display:none!important}
+.hero{padding-top:2rem}
+.hero h1{font-size:clamp(2rem,4vw,3rem)}
+.grid{align-items:start}
+.controls{display:grid;gap:1rem}
+label{font-weight:650}
+input,select,button{display:block;font:inherit;border-radius:.55rem;min-height:46px;padding:.5rem .75rem}
+input,select{color:#f4f7ff;border:1px solid #8192b0;background:#080e1f;width:100%;margin-top:.3rem}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #fde68a;outline-offset:3px}
+.output{padding:1rem 0;border-top:1px solid var(--line);margin-top:1.25rem}
+output{display:block;overflow-wrap:anywhere}
+.output h2{font-size:1rem;color:var(--accent);margin:0 0 .4rem}
+button{color:#c9f8ff;background:#132849;cursor:pointer;border:1px solid #5687b4;align-self:start}
+.card .note{font-size:.92rem;margin:1rem 0 0}
+.records{padding:0;list-style:none;margin:.5rem 0 0}
+.records li{padding:.8rem;background:#172846;border-radius:.75rem}
+.records li+li{margin-top:.6rem}
+.records p{margin:0;overflow-wrap:anywhere}
+.example ol{padding-left:1.4rem}
+.example li a,.example li strong{min-height:44px;display:flex;align-items:center}
+.example li::marker{color:var(--violet)}
+@media(max-width:520px){.languages{gap:.15rem}.languages a{padding:.45rem}.top nav{margin-top:.5rem}.hero{padding-block:1.2rem .6rem}}
